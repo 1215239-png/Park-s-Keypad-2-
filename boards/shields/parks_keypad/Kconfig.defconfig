@@ -1,0 +1,6 @@
+if SHIELD_PARKS_KEYPAD
+
+config ZMK_KEYBOARD_NAME
+    default "Park`s KeyPad"
+
+endif
